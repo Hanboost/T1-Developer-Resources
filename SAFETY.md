@@ -51,9 +51,10 @@ Community developers **must not** remove or bypass the machine’s safety protec
 
 ## Firmware and flashing
 
-- Unverified or Beta firmware binaries are **not** published in this repository.
-- Do **not** flash Beta or unverified firmware on production machines used by ordinary users.
-- This repository does **not** provide a firmware flashing or recovery tutorial at this time.
+- A **Beta** compiled firmware binary may be offered under [`firmware/`](firmware/) for developers with a technical background who want to study the image or integrate with third-party software.
+- Publication of that Beta BIN is **not** a recommendation to flash it, especially on production machines used by ordinary users.
+- This repository does **not** provide a firmware flashing or recovery tutorial, and does **not** document unofficial bypasses of safety features.
+- Do **not** flash Beta or unverified firmware unless you accept full responsibility and understand the risks.
 - Firmware source provenance and license obligations remain under review. See [`firmware/README.md`](firmware/README.md).
 
 If the firmware is later confirmed to be derived from a GPL or other copyleft open-source project, Hanboost will fulfill the corresponding obligations after the source and license are confirmed. **Do not invent a firmware license.**
