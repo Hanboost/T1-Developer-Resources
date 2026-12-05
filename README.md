@@ -63,9 +63,9 @@ For setup guidance and product FAQs, see the [official T1 tutorials and FAQ](htt
 | [docs/device-overview.md](docs/device-overview.md) | Confirmed device overview for T1 and T1 Pro |
 | [docs/gcode-reference.md](docs/gcode-reference.md) | Factory G-code command reference (English translation) |
 | [docs/communication-protocol.md](docs/communication-protocol.md) | Status of USB / Wi-Fi / file-upload protocol docs |
-| [firmware/README.md](firmware/README.md) | Firmware resource status (binaries not published yet) |
+| [firmware/README.md](firmware/README.md) | Beta firmware BIN download (V1.0.2, 2026-06-18) with disclaimers — not a flashing guide |
 | [machine-profiles/README.md](machine-profiles/README.md) | Planned LightBurn / Rayforge / other machine profiles |
-| [examples/README.md](examples/README.md) | Planned developer code examples |
+| [examples/README.md](examples/README.md) | Downloadable G-code reference examples (not factory-tested jobs) |
 | [community/README.md](community/README.md) | Planned community software directory |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute |
 | [SAFETY.md](SAFETY.md) | Safety guidance for developers and integrators |
@@ -116,7 +116,7 @@ To propose a listing, follow [CONTRIBUTING.md](CONTRIBUTING.md) and open a GitHu
 - [ ] GRBL factory default settings
 - [ ] LightBurn machine profile
 - [ ] Rayforge machine profile
-- [ ] Developer code examples
+- [x] Developer code examples
 - [ ] SVG and vector engraving integrations
 - [ ] Community software directory
 
@@ -134,7 +134,7 @@ Please read **[CONTRIBUTING.md](CONTRIBUTING.md)** before opening a pull request
 
 The T1 and T1 Pro are compact 445 nm diode laser engravers. Read **[SAFETY.md](SAFETY.md)** before developing control software, sharing machine profiles, or experimenting with G-code.
 
-Do not remove laser guards, bypass safety features, or flash unverified firmware. Follow the official user guides linked below.
+A Beta compiled firmware binary may be available under [`firmware/`](firmware/) for developers with a technical background. It is **not** a production release, **not** a recommendation that ordinary users flash the device, and **not** a flashing or recovery guide. Do not remove laser guards, bypass safety features, or flash unverified firmware. Follow the official user guides linked below.
 
 ## Licensing
 

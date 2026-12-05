@@ -17,9 +17,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - GRBL factory default settings
 - LightBurn machine profile
 - Rayforge machine profile
-- Developer code examples
 - SVG and vector engraving integrations
 - Community software directory
+
+## [0.2.0] - 2026-12-05
+
+### Added
+
+- T1 Firmware V1.0.2 (2026-06-18) Beta compiled BIN download under `firmware/` with prominent developer-only disclaimer (no flashing tutorial)
+- Downloadable G-code reference examples under `examples/` (`01`–`04`), labeled as non-factory-tested illustrative samples
+- Updated `firmware/README.md`, `examples/README.md`, root `README.md`, and `SAFETY.md` to reflect the Beta BIN and example downloads
+
+### Notes
+
+- Times for this entry are in Asia/Shanghai (UTC+8).
+- Production firmware, firmware source/license confirmation, and flashing/recovery documentation remain on the roadmap and are **not** checked off.
 
 ## [0.1.0] - 2026-12-05
 
